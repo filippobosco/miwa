@@ -1,26 +1,58 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: #FBF7F4;
+  --color-dark: #232323;
+  --color-accent: #A39382;
+  --color-text: #232323;
+  --color-muted: #685D54;
+  --color-beige-light: #FBF7F4;
+  --color-beige-mid: #A39382;
+  --color-beige-dark: #685D54;
+  --color-stone: #685D54;
+
+  --font-display: var(--font-essones);
+  --font-sans: var(--font-commutters);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+@font-face {
+  font-family: "EssonesDisplay";
+  src: url("/fonts/EssonesDisplay.otf") format("opentype");
+  font-weight: 300 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CommuttersSans";
+  src: url("/fonts/CommuttersSans-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CommuttersSans";
+  src: url("/fonts/CommuttersSans-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CommuttersSans";
+  src: url("/fonts/CommuttersSans-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-commutters), system-ui, sans-serif;
 }
